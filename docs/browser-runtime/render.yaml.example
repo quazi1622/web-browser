@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: portable-browser
+    runtime: docker
+    plan: starter
+    healthCheckPath: /
+    envVars:
+      - key: BROWSER_USERNAME
+        sync: false
+      - key: BROWSER_PASSWORD
+        sync: false
